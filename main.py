@@ -86,7 +86,6 @@ class SistemaMascotasApp:
                 imprimir_alerta("Opcion no valida.")
                 pausar()
 
-    # --- MENU MASCOTAS ---
     def menu_mascotas(self):
         while True:
             limpiar_pantalla()
@@ -99,7 +98,7 @@ class SistemaMascotasApp:
             print("6. Reactivar mascota")
             print("7. Eliminar mascota permanentemente")
             print("0. Volver")
-            print("-" * 68)
+            print("-" * 50)
 
             opcion = input("Seleccione una opcion: ").strip()
             if opcion == "1":
