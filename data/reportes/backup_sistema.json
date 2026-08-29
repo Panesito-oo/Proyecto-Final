@@ -1,0 +1,159 @@
+{
+  "fecha_generacion": "2026-08-29 02:40:00",
+  "totales": {
+    "mascotas": 5,
+    "vacunas": 5,
+    "visitas": 5
+  },
+  "mascotas": [
+    {
+      "id": 1,
+      "nombre": "Chino",
+      "especie": "Perro",
+      "raza": "Poddle",
+      "fecha_nacimiento": "2014-07-01",
+      "edad": "12 años, 1 meses",
+      "activo": true,
+      "fecha_creacion": "2026-08-29 02:40:00"
+    },
+    {
+      "id": 2,
+      "nombre": "China",
+      "especie": "Perro",
+      "raza": "Poddle",
+      "fecha_nacimiento": "2015-04-25",
+      "edad": "11 años, 4 meses",
+      "activo": true,
+      "fecha_creacion": "2026-08-29 02:40:01"
+    },
+    {
+      "id": 3,
+      "nombre": "Chiquita",
+      "especie": "Perro",
+      "raza": "Poddle",
+      "fecha_nacimiento": "2016-04-28",
+      "edad": "10 años, 4 meses",
+      "activo": true,
+      "fecha_creacion": "2026-08-29 02:40:02"
+    },
+    {
+      "id": 4,
+      "nombre": "Hachi",
+      "especie": "Perro",
+      "raza": "Poddle",
+      "fecha_nacimiento": "2018-04-28",
+      "edad": "8 años, 4 meses",
+      "activo": true,
+      "fecha_creacion": "2026-08-29 02:40:03"
+    },
+    {
+      "id": 5,
+      "nombre": "Pollito",
+      "especie": "Ave",
+      "raza": "Perico Australiano",
+      "fecha_nacimiento": "2025-11-30",
+      "edad": "8 meses",
+      "activo": true,
+      "fecha_creacion": "2026-08-29 02:40:04"
+    }
+  ],
+  "vacunas": [
+    {
+      "id": 1,
+      "mascota_id": 1,
+      "nombre_mascota": "Chino",
+      "tipo": "Rabia",
+      "fecha_aplicada": "2025-08-10",
+      "intervalo_minimo_dias": 365,
+      "proxima_dosis": "2026-08-10",
+      "estado": "Vigente"
+    },
+    {
+      "id": 2,
+      "mascota_id": 1,
+      "nombre_mascota": "Chino",
+      "tipo": "Polivalente Canina",
+      "fecha_aplicada": "2025-09-01",
+      "intervalo_minimo_dias": 365,
+      "proxima_dosis": "2026-09-01",
+      "estado": "Vigente"
+    },
+    {
+      "id": 3,
+      "mascota_id": 2,
+      "nombre_mascota": "China",
+      "tipo": "Rabia",
+      "fecha_aplicada": "2025-08-10",
+      "intervalo_minimo_dias": 365,
+      "proxima_dosis": "2026-08-10",
+      "estado": "Vigente"
+    },
+    {
+      "id": 4,
+      "mascota_id": 3,
+      "nombre_mascota": "Chiquita",
+      "tipo": "Rabia",
+      "fecha_aplicada": "2025-08-15",
+      "intervalo_minimo_dias": 365,
+      "proxima_dosis": "2026-08-15",
+      "estado": "Vigente"
+    },
+    {
+      "id": 5,
+      "mascota_id": 4,
+      "nombre_mascota": "Hachi",
+      "tipo": "Rabia",
+      "fecha_aplicada": "2025-08-15",
+      "intervalo_minimo_dias": 365,
+      "proxima_dosis": "2026-08-15",
+      "estado": "Vigente"
+    }
+  ],
+  "visitas_veterinarias": [
+    {
+      "id": 1,
+      "mascota_id": 1,
+      "nombre_mascota": "Chino",
+      "fecha": "2025-08-10",
+      "motivo": "Chequeo anual y vacuna",
+      "diagnostico": "Mascota sana y en buen peso",
+      "costo": "$450.00"
+    },
+    {
+      "id": 2,
+      "mascota_id": 2,
+      "nombre_mascota": "China",
+      "fecha": "2025-08-10",
+      "motivo": "Revisión dental y vacuna",
+      "diagnostico": "Limpieza dental recomendada a futuro",
+      "costo": "$400.00"
+    },
+    {
+      "id": 3,
+      "mascota_id": 3,
+      "nombre_mascota": "Chiquita",
+      "fecha": "2025-08-15",
+      "motivo": "Vacunación y corte de uñas",
+      "diagnostico": "Todo en orden",
+      "costo": "$350.00"
+    },
+    {
+      "id": 4,
+      "mascota_id": 4,
+      "nombre_mascota": "Hachi",
+      "fecha": "2025-08-15",
+      "motivo": "Control general y vacuna",
+      "diagnostico": "Excelente estado físico",
+      "costo": "$350.00"
+    },
+    {
+      "id": 5,
+      "mascota_id": 5,
+      "nombre_mascota": "Pollito",
+      "fecha": "2026-01-10",
+      "motivo": "Revisión preventiva de plumaje",
+      "diagnostico": "Plumaje y peso saludables",
+      "costo": "$200.00"
+    }
+  ]
+}

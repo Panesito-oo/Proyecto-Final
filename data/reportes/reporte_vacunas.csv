@@ -1,0 +1,6 @@
+ID Vacuna,ID Mascota,Nombre Mascota,Tipo Vacuna,Fecha Aplicada,Intervalo Minimo (Dias),Proxima Dosis,Estado Vigencia
+1,1,Chino,Rabia,2025-08-10,365,2026-08-10,Vigente
+2,1,Chino,Polivalente Canina,2025-09-01,365,2026-09-01,Vigente
+3,2,China,Rabia,2025-08-10,365,2026-08-10,Vigente
+4,3,Chiquita,Rabia,2025-08-15,365,2026-08-15,Vigente
+5,4,Hachi,Rabia,2025-08-15,365,2026-08-15,Vigente

@@ -1,0 +1,19 @@
+{
+  "nombre_clinica": "PetCare - Sistema de Cuidado de Mascotas",
+  "version": "1.0.0",
+  "intervalos_vacunas_dias": {
+    "Rabia": 365,
+    "Parvovirus": 180,
+    "Moquillo": 180,
+    "Triple Felina": 365,
+    "Leucemia Felina": 365,
+    "Polivalente Canina": 365,
+    "Desparasitacion": 90,
+    "General": 180
+  },
+  "rutas": {
+    "base_datos": "data/mascotas.db",
+    "auditoria": "auditoria.json",
+    "reportes_csv": "data/reportes/"
+  }
+}

@@ -1,0 +1,73 @@
+[
+  {
+    "timestamp": "2026-08-29 02:40:00",
+    "entidad": "MASCOTA",
+    "operacion": "CREAR",
+    "detalles": {
+      "id": 1,
+      "nombre": "Chino",
+      "especie": "Perro",
+      "raza": "Poddle",
+      "fecha_nacimiento": "2014-07-01"
+    }
+  },
+  {
+    "timestamp": "2026-08-29 02:40:01",
+    "entidad": "MASCOTA",
+    "operacion": "CREAR",
+    "detalles": {
+      "id": 2,
+      "nombre": "China",
+      "especie": "Perro",
+      "raza": "Poddle",
+      "fecha_nacimiento": "2015-04-25"
+    }
+  },
+  {
+    "timestamp": "2026-08-29 02:40:02",
+    "entidad": "MASCOTA",
+    "operacion": "CREAR",
+    "detalles": {
+      "id": 3,
+      "nombre": "Chiquita",
+      "especie": "Perro",
+      "raza": "Poddle",
+      "fecha_nacimiento": "2016-04-28"
+    }
+  },
+  {
+    "timestamp": "2026-08-29 02:40:03",
+    "entidad": "MASCOTA",
+    "operacion": "CREAR",
+    "detalles": {
+      "id": 4,
+      "nombre": "Hachi",
+      "especie": "Perro",
+      "raza": "Poddle",
+      "fecha_nacimiento": "2018-04-28"
+    }
+  },
+  {
+    "timestamp": "2026-08-29 02:40:04",
+    "entidad": "MASCOTA",
+    "operacion": "CREAR",
+    "detalles": {
+      "id": 5,
+      "nombre": "Pollito",
+      "especie": "Ave",
+      "raza": "Perico Australiano",
+      "fecha_nacimiento": "2025-11-30"
+    }
+  },
+  {
+    "timestamp": "2026-08-29 03:16:08",
+    "entidad": "VACUNA",
+    "operacion": "CREAR",
+    "detalles": {
+      "id": 6,
+      "mascota_id": 1,
+      "tipo": "Moquillo",
+      "fecha": "2026-08-28"
+    }
+  }
+]
