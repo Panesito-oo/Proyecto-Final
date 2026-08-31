@@ -1,5 +1,4 @@
 from .errores_dominio import (
-    MascotaError,
     VacunaPrematuraError,
     MascotaNoEncontradaError,
     MascotaInactivaError,
@@ -9,7 +8,6 @@ from .errores_dominio import (
 )
 
 __all__ = [
-    "MascotaError",
     "VacunaPrematuraError",
     "MascotaNoEncontradaError",
     "MascotaInactivaError",

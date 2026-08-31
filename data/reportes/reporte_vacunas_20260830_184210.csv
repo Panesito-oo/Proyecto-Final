@@ -1,0 +1,6 @@
+﻿ID Vacuna,ID Mascota,Nombre Mascota,Tipo Vacuna,Fecha Aplicada,Intervalo Minimo (Dias),Proxima Dosis,Estado Vigencia
+8,2,China,Rabia,2026-08-30,365,2027-08-30,Vigente (365 días)
+6,1,Chino,Moquillo,2026-08-28,180,2027-02-24,Vigente (178 días)
+2,1,Chino,Polivalente Canina,2025-09-01,365,2026-09-01,Por vencer en 2 días
+5,4,Hachi,Rabia,2025-08-15,365,2026-08-15,Vencida hace 15 días
+3,2,China,Rabia,2025-08-10,365,2026-08-10,Vencida hace 20 días

@@ -1,0 +1,344 @@
+{
+  "fecha_generacion": "2026-08-30 18:01:56",
+  "totales": {
+    "mascotas": 5,
+    "vacunas": 6,
+    "visitas": 4
+  },
+  "mascotas": [
+    {
+      "id": 1,
+      "nombre": "Chino",
+      "especie": "Perro",
+      "raza": "Poddle",
+      "fecha_nacimiento": "2014-07-01",
+      "edad": "12 años, 1 meses",
+      "activo": true,
+      "fecha_creacion": "2026-08-29 02:46:34"
+    },
+    {
+      "id": 2,
+      "nombre": "China",
+      "especie": "Perro",
+      "raza": "Poddle",
+      "fecha_nacimiento": "2015-04-25",
+      "edad": "11 años, 4 meses",
+      "activo": true,
+      "fecha_creacion": "2026-08-29 02:46:34"
+    },
+    {
+      "id": 3,
+      "nombre": "Chiquita",
+      "especie": "Perro",
+      "raza": "Chihuahua",
+      "fecha_nacimiento": "2016-04-28",
+      "edad": "10 años, 4 meses",
+      "activo": true,
+      "fecha_creacion": "2026-08-29 02:46:34"
+    },
+    {
+      "id": 4,
+      "nombre": "Hachi",
+      "especie": "Perro",
+      "raza": "Poddle",
+      "fecha_nacimiento": "2018-04-28",
+      "edad": "8 años, 4 meses",
+      "activo": true,
+      "fecha_creacion": "2026-08-29 02:46:34"
+    },
+    {
+      "id": 6,
+      "nombre": "Chipotes",
+      "especie": "Gato",
+      "raza": "Cálico",
+      "fecha_nacimiento": "2026-03-28",
+      "edad": "5 meses",
+      "activo": true,
+      "fecha_creacion": "2026-08-30 17:48:13"
+    }
+  ],
+  "vacunas": [
+    {
+      "id": 7,
+      "mascota_id": 1,
+      "nombre_mascota": "Chino",
+      "tipo": "Rabia",
+      "fecha_aplicada": "2026-08-30",
+      "intervalo_minimo_dias": 365,
+      "proxima_dosis": "2027-08-30",
+      "estado": "Vigente (365 días)"
+    },
+    {
+      "id": 6,
+      "mascota_id": 1,
+      "nombre_mascota": "Chino",
+      "tipo": "Moquillo",
+      "fecha_aplicada": "2026-08-28",
+      "intervalo_minimo_dias": 180,
+      "proxima_dosis": "2027-02-24",
+      "estado": "Vigente (178 días)"
+    },
+    {
+      "id": 2,
+      "mascota_id": 1,
+      "nombre_mascota": "Chino",
+      "tipo": "Polivalente Canina",
+      "fecha_aplicada": "2025-09-01",
+      "intervalo_minimo_dias": 365,
+      "proxima_dosis": "2026-09-01",
+      "estado": "Por vencer en 2 días"
+    },
+    {
+      "id": 4,
+      "mascota_id": 3,
+      "nombre_mascota": "Chiquita",
+      "tipo": "Rabia",
+      "fecha_aplicada": "2025-08-15",
+      "intervalo_minimo_dias": 365,
+      "proxima_dosis": "2026-08-15",
+      "estado": "Vencida hace 15 días"
+    },
+    {
+      "id": 5,
+      "mascota_id": 4,
+      "nombre_mascota": "Hachi",
+      "tipo": "Rabia",
+      "fecha_aplicada": "2025-08-15",
+      "intervalo_minimo_dias": 365,
+      "proxima_dosis": "2026-08-15",
+      "estado": "Vencida hace 15 días"
+    },
+    {
+      "id": 3,
+      "mascota_id": 2,
+      "nombre_mascota": "China",
+      "tipo": "Rabia",
+      "fecha_aplicada": "2025-08-10",
+      "intervalo_minimo_dias": 365,
+      "proxima_dosis": "2026-08-10",
+      "estado": "Vencida hace 20 días"
+    }
+  ],
+  "visitas_veterinarias": [
+    {
+      "id": 6,
+      "mascota_id": 6,
+      "nombre_mascota": "Chipotes",
+      "fecha": "2026-08-26",
+      "motivo": "Esterilización",
+      "diagnostico": "El procedimiento fu éxitoso y la mascota responde correctamente",
+      "costo": "$1150.00"
+    },
+    {
+      "id": 3,
+      "mascota_id": 3,
+      "nombre_mascota": "Chiquita",
+      "fecha": "2025-08-15",
+      "motivo": "Vacunación y corte de uñas",
+      "diagnostico": "Todo en orden",
+      "costo": "$350.00"
+    },
+    {
+      "id": 4,
+      "mascota_id": 4,
+      "nombre_mascota": "Hachi",
+      "fecha": "2025-08-15",
+      "motivo": "Control general y vacuna",
+      "diagnostico": "Excelente estado físico",
+      "costo": "$350.00"
+    },
+    {
+      "id": 1,
+      "mascota_id": 1,
+      "nombre_mascota": "Chino",
+      "fecha": "2025-08-10",
+      "motivo": "Chequeo anual y vacuna",
+      "diagnostico": "Mascota sana y en buen peso",
+      "costo": "$450.00"
+    }
+  ],
+  "auditoria_reciente": [
+    {
+      "timestamp": "2026-08-30 18:01:37",
+      "entidad": "EXPORTACION",
+      "operacion": "EXPORTAR_CSV_VACUNAS",
+      "detalles": {
+        "ruta": "data\\reportes\\reporte_vacunas_20260830_180137.csv",
+        "total": 6
+      }
+    },
+    {
+      "timestamp": "2026-08-30 18:01:11",
+      "entidad": "EXPORTACION",
+      "operacion": "EXPORTAR_CSV_MASCOTAS",
+      "detalles": {
+        "ruta": "data\\reportes\\reporte_mascotas_20260830_180111.csv",
+        "total": 5
+      }
+    },
+    {
+      "timestamp": "2026-08-30 17:58:44",
+      "entidad": "VISITA",
+      "operacion": "ELIMINAR",
+      "detalles": {
+        "id": 2,
+        "mascota_id": 2
+      }
+    },
+    {
+      "timestamp": "2026-08-30 17:57:49",
+      "entidad": "VISITA",
+      "operacion": "CREAR",
+      "detalles": {
+        "id": 6,
+        "mascota_id": 6,
+        "costo": 1150.0,
+        "motivo": "Esterilización"
+      }
+    },
+    {
+      "timestamp": "2026-08-30 17:56:21",
+      "entidad": "VACUNA",
+      "operacion": "ELIMINAR",
+      "detalles": {
+        "id": 1,
+        "tipo": "Rabia",
+        "mascota_id": 1
+      }
+    },
+    {
+      "timestamp": "2026-08-30 17:52:31",
+      "entidad": "VACUNA",
+      "operacion": "CREAR",
+      "detalles": {
+        "id": 7,
+        "mascota_id": 1,
+        "tipo": "Rabia",
+        "fecha": "2026-08-30"
+      }
+    },
+    {
+      "timestamp": "2026-08-30 17:51:21",
+      "entidad": "MASCOTA",
+      "operacion": "ELIMINAR_FISICO",
+      "detalles": {
+        "id": 5,
+        "nombre": "Pollito"
+      }
+    },
+    {
+      "timestamp": "2026-08-30 17:50:51",
+      "entidad": "MASCOTA",
+      "operacion": "REACTIVAR",
+      "detalles": {
+        "id": 4,
+        "nombre": "Hachi"
+      }
+    },
+    {
+      "timestamp": "2026-08-30 17:50:22",
+      "entidad": "MASCOTA",
+      "operacion": "BAJA_LOGICA",
+      "detalles": {
+        "id": 4,
+        "nombre": "Hachi"
+      }
+    },
+    {
+      "timestamp": "2026-08-30 17:49:50",
+      "entidad": "MASCOTA",
+      "operacion": "ACTUALIZAR",
+      "detalles": {
+        "id": 3,
+        "nombre": "Chiquita",
+        "especie": "Perro",
+        "raza": "Chihuahua",
+        "fecha_nacimiento": "2016-04-28",
+        "edad": "10 años, 4 meses",
+        "activo": true,
+        "fecha_creacion": "2026-08-29 02:46:34"
+      }
+    },
+    {
+      "timestamp": "2026-08-30 17:48:13",
+      "entidad": "MASCOTA",
+      "operacion": "CREAR",
+      "detalles": {
+        "id": 6,
+        "nombre": "Chipotes",
+        "especie": "Gato"
+      }
+    },
+    {
+      "timestamp": "2026-08-29 03:16:08",
+      "entidad": "VACUNA",
+      "operacion": "CREAR",
+      "detalles": {
+        "id": 6,
+        "mascota_id": 1,
+        "tipo": "Moquillo",
+        "fecha": "2026-08-28"
+      }
+    },
+    {
+      "timestamp": "2026-08-29 02:40:04",
+      "entidad": "MASCOTA",
+      "operacion": "CREAR",
+      "detalles": {
+        "id": 5,
+        "nombre": "Pollito",
+        "especie": "Ave",
+        "raza": "Perico Australiano",
+        "fecha_nacimiento": "2025-11-30"
+      }
+    },
+    {
+      "timestamp": "2026-08-29 02:40:03",
+      "entidad": "MASCOTA",
+      "operacion": "CREAR",
+      "detalles": {
+        "id": 4,
+        "nombre": "Hachi",
+        "especie": "Perro",
+        "raza": "Poddle",
+        "fecha_nacimiento": "2018-04-28"
+      }
+    },
+    {
+      "timestamp": "2026-08-29 02:40:02",
+      "entidad": "MASCOTA",
+      "operacion": "CREAR",
+      "detalles": {
+        "id": 3,
+        "nombre": "Chiquita",
+        "especie": "Perro",
+        "raza": "Poddle",
+        "fecha_nacimiento": "2016-04-28"
+      }
+    },
+    {
+      "timestamp": "2026-08-29 02:40:01",
+      "entidad": "MASCOTA",
+      "operacion": "CREAR",
+      "detalles": {
+        "id": 2,
+        "nombre": "China",
+        "especie": "Perro",
+        "raza": "Poddle",
+        "fecha_nacimiento": "2015-04-25"
+      }
+    },
+    {
+      "timestamp": "2026-08-29 02:40:00",
+      "entidad": "MASCOTA",
+      "operacion": "CREAR",
+      "detalles": {
+        "id": 1,
+        "nombre": "Chino",
+        "especie": "Perro",
+        "raza": "Poddle",
+        "fecha_nacimiento": "2014-07-01"
+      }
+    }
+  ]
+}
